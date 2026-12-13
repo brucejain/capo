@@ -123,3 +123,4 @@ MIDI mappings save to the active controller profile. If you change profiles with
 Capo is a product of NCH Software. Windows is a trademark of Microsoft Corporation. Other product and company names mentioned may be trademarks of their respective owners.
 
 <!-- m:6dcc25440b -->
+
